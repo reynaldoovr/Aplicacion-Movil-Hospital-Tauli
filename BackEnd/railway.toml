@@ -1,0 +1,5 @@
+[build]
+builder = "NIXPACKS"
+
+[environments.production]
+variables = { SPRING_PROFILES_ACTIVE = "railway" } 
